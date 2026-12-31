@@ -25,6 +25,9 @@ on:
       - 'templates/**/workflow.json'
       - 'examples/**.json'
 
+permissions:
+  contents: read
+
 jobs:
   payload-schema:
     name: examples/ JSON validity

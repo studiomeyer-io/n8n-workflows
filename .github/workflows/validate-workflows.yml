@@ -32,6 +32,9 @@ on:
       - 'STATUS.md'
       - '.github/workflows/validate-workflows.yml'
 
+permissions:
+  contents: read
+
 jobs:
   validate:
     name: Validate workflow.json files
